@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Larson Real Estate Team — homes, market insights and local expertise in Santa Cruz and Monterey.">
+  <title>Larson Real Estate Team | Santa Cruz & Monterey</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Larson Real Estate home">
+      <span class="brand-main">LARSON <i>|</i> <b>eXp</b></span>
+      <span class="brand-sub">REAL ESTATE TEAM</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="mainNav" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home">BUY</a><a href="#listings">SELL</a><a href="#communities">COMMUNITIES</a>
+      <a href="#features">TESTIMONIALS</a><a href="#team">TEAM</a><a href="mailto:info@larsonnrealestate.com?subject=Contact%20Larson%20Real%20Estate">CONTACT US</a>
+      <a href="#footer">BLOG</a><a class="login-link" href="#contact">LOGIN</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      
+      <div class="hero-content">
+        <h1>Sell Your Home For MORE</h1>
+        <form class="hero-search" id="homeSearch">
+          <input id="searchLocation" type="search" placeholder="Start your search by city, neighborhood or zipcode" aria-label="Search by city, neighborhood or zipcode">
+          <button aria-label="Search homes" type="submit">⌕</button>
+        </form>
+        <p class="search-feedback" id="searchFeedback" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="press-section">
+      <h2 class="eyebrow">AS SEEN ON</h2>
+      <div class="press-logos" aria-label="Media logos">
+        <span class="abc">abc</span><strong class="fox">FOX</strong><strong class="cbs">◉CBS</strong>
+        <strong class="kion">KION <small>5/46</small></strong><strong class="nbc">🌈<br>NBC</strong>
+      </div>
+    </section>
+
+    <section class="success-section panel">
+      <div class="success-image">
+        <!-- <div class="magazine-cover"> -->
+          <img src="hero.png" alt="">
+          <span class="mag-small">SUCCESS</span><b>125</b><span>FINALIST</span>
+          <!-- <div class="mag-person"></div> -->
+        </div>
+      <div class="success-copy">
+        <h2>Introducing the SUCCESS 125</h2>
+        <p>We are so honored to announce that Jeremy Larson is recognized by Success Magazine as an entrepreneur and an award-winning real estate leader and agent!</p>
+        <p>Jeremy is passionate about helping others grow. Through proven strategies, a commitment to service, and a team-first mindset, he helps clients and real estate professionals reach their goals.</p>
+        <a class="text-link" href="#team">MEET OUR TEAM →</a>
+      </div>
+    </section>
+
+    <section class="market-section panel">
+      <h2>Market Trends in <span id="marketCity">Santa Cruz</span></h2>
+      <div class="market-tabs" role="tablist" aria-label="Market location">
+        <button class="market-tab active" data-city="Santa Cruz" role="tab" aria-selected="true">Santa Cruz</button>
+        <button class="market-tab" data-city="Monterey" role="tab" aria-selected="false">Monterey</button>
+      </div>
+      <div class="stats-grid">
+        <div class="stat"><span class="stat-icon">⌂</span><small>ACTIVE LISTINGS</small><b id="activeListings">248</b></div>
+        <div class="stat"><span class="stat-icon">$</span><small>MEDIAN PRICE</small><b id="medianPrice">$1.25M</b></div>
+        <div class="stat"><span class="stat-icon">▧</span><small>DAYS ON MARKET</small><b id="daysMarket">29</b></div>
+        <div class="stat"><span class="stat-icon">↗</span><small>PRICE / SQ FT</small><b id="priceSqft">$782</b></div>
+      </div>
+      <div class="chart-area">
+        <div class="chart" aria-label="Illustrative market trend chart">
+          <div class="chart-y"><span>10%</span><span>5%</span><span>0%</span><span>-5%</span></div>
+          <svg viewBox="0 0 560 155" preserveAspectRatio="none" role="img" aria-label="Market trend line">
+            <path class="grid-line" d="M0 20H560 M0 60H560 M0 100H560 M0 140H560"/>
+            <polyline id="trendLine" points="5,18 65,65 125,100 185,115 245,120 305,121 365,111 425,115 485,108 555,104"/>
+          </svg>
+          <div class="chart-x"><span>JAN</span><span>MAR</span><span>MAY</span><span>JUL</span><span>SEP</span><span>NOV</span></div>
+        </div>
+        <p class="chart-note">Local market conditions change regularly. Explore current listings and connect with our team for a detailed market analysis.</p>
+      </div>
+      <a class="button dark" href="#contact">VIEW MARKET REPORT</a>
+    </section>
+
+    <section class="listings-section panel" id="listings">
+      <h2 class="section-title">HOME LISTINGS</h2>
+      <div class="listing-grid">
+        <article class="listing-card"><img src="house 1.jpg" alt="Modern home exterior"><div class="listing-info"><span class="tag">FOR SALE</span><h3>Coastal Contemporary Home</h3><p>Santa Cruz, CA</p><strong>$1,295,000</strong><small>4 Beds · 3 Baths · 2,180 Sq Ft</small></div></article>
+        <article class="listing-card"><img src="house 2.jpg" alt="Home with landscaped yard"><div class="listing-info"><span class="tag">FEATURED</span><h3>Beautiful Hillside Retreat</h3><p>Monterey, CA</p><strong>$1,850,000</strong><small>3 Beds · 2 Baths · 1,940 Sq Ft</small></div></article>
+        <article class="listing-card"><img src="house 33.jpg" alt="Bright modern house"><div class="listing-info"><span class="tag">NEW</span><h3>Light-Filled Family Home</h3><p>Aptos, CA</p><strong>$1,075,000</strong><small>3 Beds · 2 Baths · 1,760 Sq Ft</small></div></article>
+        <article class="listing-card"><img src="house 4.jpg" alt="Contemporary house"><div class="listing-info"><span class="tag">FOR SALE</span><h3>Modern Architecture & Views</h3><p>Capitola, CA</p><strong>$1,495,000</strong><small>4 Beds · 3 Baths · 2,320 Sq Ft</small></div></article>
+        <article class="listing-card"><img src="house 5.jpg" alt="Luxury home interior"><div class="listing-info"><span class="tag">OPEN HOUSE</span><h3>Private Garden Residence</h3><p>Carmel, CA</p><strong>$2,100,000</strong><small>3 Beds · 3 Baths · 2,040 Sq Ft</small></div></article>
+        <article class="listing-card"><img src="house 6.jpg" alt="Warm wood home"><div class="listing-info"><span class="tag">JUST LISTED</span><h3>Charming Craftsman Home</h3><p>Scotts Valley, CA</p><strong>$1,180,000</strong><small>3 Beds · 2 Baths · 1,850 Sq Ft</small></div></article>
+      </div>
+      <a class="button dark" href="https://www.larsonrealestate.com/" target="_blank" rel="noopener">SEE MORE LISTINGS</a>
+    </section>
+
+    <section class="feature-band" id="features">
+      <article><div class="feature-icon">⌕</div><h3>Search New Homes for Sale</h3><p>Find the latest homes and properties available in your favorite neighborhoods.</p><a href="#listings">READ MORE</a></article>
+      <article><div class="feature-icon">⌂</div><h3>What's Your Home Worth?</h3><p>Discover the current value of your home with a local market review.</p><a href="mailto:info@larsonnrealestate.com?subject=Enquiry%20About%20Your%20Services">READ MORE</a></article>
+      <article><div class="feature-icon">▤</div><h3>Why List With Us?</h3><p>Experience expert guidance, smart marketing and dedicated support.</p><a href="mailto:info@larsonnrealestate.com?subject=Enquiry%20About%20Your%20Services">READ MORE</a></article>
+    </section>
+
+    <section class="neighborhoods panel" id="communities">
+      <h2 class="section-title">EXPLORE OUR NEIGHBORHOODS</h2>
+      <div class="neighborhood-grid">
+        <a href="#contact"><img src="househood 1.jpg" alt=""><span>Aptos</span></a>
+        <a href="#contact"><img src="househood 2.jpg" alt=""><span>Ben Lomond</span></a>
+        <a href="#contact"><img src="househood 3.jpg" alt=""><span>Big Sur</span></a>
+        <a href="#contact"><img src="househood 4.jpg" alt=""><span>Boulder Creek</span></a>
+        <a href="#contact"><img src="househood 5.jpg" alt=""><span>Brookdale</span></a>
+        <a href="#contact"><img src="househood 6.jpg" alt=""><span>Capitola</span></a>
+        <a href="#contact"><img src="househood 7.jpg" alt=""><span>Carmel</span></a>
+        <a href="#contact"><img src="househood 8.jpg" alt=""><span>Carmel Valley</span></a>
+        <a href="#contact"><img src="househood 9.jpg" alt=""><span>Pacific Grove</span></a>
+      </div>
+    </section>
+
+    <section class="team-section panel" id="team">
+      <h2 class="section-title">OUR TEAM</h2>
+      <div class="team-carousel">
+        <button class="carousel-arrow prev" aria-label="Previous team members">‹</button>
+        <div class="team-track" id="teamTrack">
+          <article class="team-card"><img src="ceo.png" alt="Jeremy Larson"><h3>JEREMY LARSON</h3><p>CEO</p><a href="mailto:info@larsonnrealestate.com?subject=Enquiry%20About%20Your%20Services">GET IN TOUCH</a></article>
+          <article class="team-card"><img src="realtor1.png" alt="Katie Keeler"><h3>KATIE KEELER</h3><p>REALTOR®</p><a href="mailto:info@larsonnrealestate.com?subject=Enquiry%20About%20Your%20Services">GET IN TOUCH</a></article>
+          <article class="team-card"><img src="realtor2.png" alt="Brant Schenk"><h3>BRANT SCHENK</h3><p>REALTOR®</p><a href="mailto:info@larsonnrealestate.com?subject=Enquiry%20About%20Your%20Services">GET IN TOUCH</a></article>
+          <article class="team-card"><img src="realtor3.png" alt="Team member"><h3>CHELSIE WIGET</h3><p>REALTOR®</p><a href="mailto:info@larsonnrealestate.com?subject=Enquiry%20About%20Your%20Services">GET IN TOUCH</a></article>
+        </div>
+        <button class="carousel-arrow next" aria-label="Next team members">›</button>
+      </div>
+    </section>
+
+    <!-- <section class="contact-section" id="contact">
+      <h2 class="section-title">GET IN TOUCH WITH US</h2>
+      <div class="contact-wrap">
+        <div class="map-card"><span class="map-pin">●</span><p>26366 Carmel Rancho Lane<br>Suite A, Carmel-by-the-Sea, CA 93923</p></div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-row"><input required name="firstName" placeholder="First Name"><input required name="lastName" placeholder="Last Name"></div>
+          <input required type="email" name="email" placeholder="Email Address">
+          <input name="phone" type="tel" placeholder="Phone Number">
+          <select name="interest" required><option value="">I'm interested in...</option><option>Buying a home</option><option>Selling a home</option><option>Home valuation</option><option>General information</option></select>
+          <textarea required name="message" rows="4" placeholder="How can we help you?"></textarea>
+          <label class="consent"><input type="checkbox" required> I agree to be contacted by the Larson Real Estate Team.</label>
+          <button class="button dark" type="submit">SUBMIT</button>
+          <p class="form-feedback" id="formFeedback" aria-live="polite"></p>
+        </form> -->
+      </div>
+      <div class="contact-details"><span>📍26366 Carmel Rancho Lane Suite A, Carmel-by-the-Sea, CA 93923</span><a href="tel:+13027131428">☎ (302) 713-1428</a><a href="mailto:info@larsonnrealestate.com">✉ info@larsonnrealestate.com</a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="footer">
+    <div class="footer-brand"><div class="exp-logo">eXp<small>REALTY</small></div><p>Local knowledge.<br>Exceptional results.</p><div class="socials"><a href="#footer" aria-label="Facebook">f</a><a href="#footer" aria-label="Instagram">◎</a><a href="#footer" aria-label="LinkedIn">in</a></div></div>
+    <div><h3>POPULAR PAGES</h3><a href="#listings">Buy</a><a href="#listings">Sell</a><a href="#communities">Communities</a><a href="#team">Our Team</a><a href="mailto:info@larsonrealestate.com?subject=Contact%20Larson%20Real%20Estate">Contact Us</a></div>
+    <div><h3>LARSON REAL ESTATE TEAM</h3><p>26366 Carmel Rancho Lane, Suite A<br>Carmel-by-the-Sea, CA 93923</p><p>(302) 713-1428<br>info@larsonnrealestate.com</p><p>Monday – Sunday<br>8:00 AM – 6:00 PM</p></div>
+    <!-- <div class="footer-map">⌖<small>Carmel-by-the-Sea<br>California</small></div> -->
+    <div class="copyright">© <span id="year"></span> Larson Real Estate Team. All rights reserved.</div>
+  </footer>
+  <a class="floating-call" href="sms:+13027131428" aria-label="Message Larson Real Estate" title="Send a text message"><svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true" focusable="false"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5 7.7 7.7 0 0 1-3.4-.8L4 20l1.3-4.1a7.5 7.5 0 1 1 14.7-4.4Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 11.5h8M8 14.5h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a>
+  <script src="script.js"></script>
+</body>
+</html>
