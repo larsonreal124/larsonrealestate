@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Client Reviews | Larson Real Estate</title>
+
+<style>
+
+/* =========================
+   GENERAL RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffffff;
+    color: #444;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    width: 100%;
+    height: 300px;
+
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.35),
+            rgba(0,0,0,0.35)
+        ),
+        url("./family.png")
+        center 50% / cover no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 36px;
+    font-weight: 700;
+    padding: 15px;
+}
+
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+.reviews-section {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 45px 25px 70px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 25px;
+    font-weight: 600;
+    color: #444;
+    margin-bottom: 35px;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 75px;
+    height: 2px;
+    background: #e5e5e5;
+    margin: 12px auto 0;
+}
+
+
+/* =========================
+   AGENT FILTER
+========================= */
+
+.agent-filter {
+    max-width: 900px;
+    margin: 0 auto 35px;
+}
+
+.agent-filter p {
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 8px;
+}
+
+.agent-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.agent-list button {
+    border: none;
+    background: #e9eaec;
+    color: #555;
+    padding: 7px 11px;
+    font-size: 11px;
+    transition: 0.3s;
+}
+
+.agent-list button:hover {
+    background: #333;
+    color: white;
+}
+
+
+/* =========================
+   REVIEW CONTAINER
+========================= */
+
+.review-container {
+    max-width: 900px;
+    margin: auto;
+}
+
+.review-card {
+    padding: 25px 0 35px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.review-top {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+}
+
+
+/* =========================
+   AGENT IMAGE
+========================= */
+
+.agent-photo {
+    width: 125px;
+    min-width: 125px;
+    height: 125px;
+    overflow: hidden;
+}
+
+.agent-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+}
+
+
+/* =========================
+   REVIEW DETAILS
+========================= */
+
+.review-details {
+    flex: 1;
+}
+
+.review-title {
+    color: #555;
+    font-size: 20px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.stars {
+    color: #e7c500;
+    font-size: 19px;
+    letter-spacing: -2px;
+    margin-bottom: 5px;
+}
+
+.rating {
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 12px;
+}
+
+.expertise {
+    display: flex;
+    gap: 35px;
+    font-size: 12px;
+    color: #777;
+}
+
+.expertise span {
+    display: block;
+    margin-bottom: 3px;
+}
+
+.expertise .stars {
+    font-size: 13px;
+    margin: 0;
+}
+
+
+/* =========================
+   REVIEW TEXT
+========================= */
+
+.review-text {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #777;
+    margin-top: 20px;
+    text-align: left;
+}
+
+.reviewer-name {
+    text-align: right;
+    color: #888;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+
+/* =========================
+   ZILLOW LOGO
+========================= */
+
+.zillow {
+    text-align: center;
+    margin-top: 22px;
+    margin-bottom: 12px;
+}
+
+.zillow img {
+    width: 75px;
+    height: auto;
+}
+
+
+/* =========================
+   REVIEW BUTTON
+========================= */
+
+.review-button {
+    display: block;
+    margin: auto;
+
+    background: #333;
+    color: white;
+
+    border: none;
+    border-radius: 3px;
+
+    padding: 12px 22px;
+    font-size: 13px;
+
+    transition: 0.3s;
+}
+
+.review-button:hover {
+    background: #555;
+}
+
+
+/* =========================
+   PAGINATION
+========================= */
+
+.pagination {
+    padding: 55px 0 20px;
+    text-align: center;
+}
+
+.pagination a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 30px;
+    height: 30px;
+
+    font-size: 12px;
+    color: #555;
+
+    margin: 4px;
+    border-radius: 50%;
+}
+
+.pagination a.active {
+    background: #f5d52b;
+    color: #333;
+}
+
+.pagination a:hover {
+    background: #eeeeee;
+}
+
+.pagination .previous,
+.pagination .next {
+    display: block;
+    width: auto;
+    height: auto;
+    margin: 15px auto;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    width: 100%;
+    background: #37393a;
+    color: white;
+    padding: 55px 7%;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1.5fr;
+    gap: 60px;
+}
+
+.footer-logo {
+    font-size: 55px;
+    font-weight: 300;
+    letter-spacing: -4px;
+    line-height: 1;
+}
+
+.footer-logo span {
+    display: block;
+    font-size: 14px;
+    letter-spacing: 5px;
+    margin-left: 7px;
+}
+
+.footer-column h4 {
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.footer-column p,
+.footer-column a {
+    display: block;
+    color: #ddd;
+    font-size: 11px;
+    line-height: 2.2;
+}
+
+.footer-column a:hover {
+    color: white;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    .hero {
+        height: 260px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .reviews-section {
+        padding: 35px 20px 50px;
+    }
+
+    .section-title {
+        font-size: 22px;
+    }
+
+    .agent-filter {
+        margin-bottom: 25px;
+    }
+
+    .agent-list {
+        gap: 4px;
+    }
+
+    .agent-list button {
+        font-size: 10px;
+        padding: 7px 9px;
+    }
+
+    .review-top {
+        gap: 15px;
+    }
+
+    .agent-photo {
+        width: 95px;
+        min-width: 95px;
+        height: 110px;
+    }
+
+    .review-title {
+        font-size: 15px;
+        letter-spacing: 1.3px;
+    }
+
+    .stars {
+        font-size: 16px;
+    }
+
+    .rating {
+        font-size: 12px;
+    }
+
+    .expertise {
+        gap: 15px;
+        font-size: 10px;
+    }
+
+    .expertise .stars {
+        font-size: 11px;
+    }
+
+    .review-text {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+
+    .footer-logo {
+        font-size: 45px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .hero {
+        height: 230px;
+    }
+
+    .hero h1 {
+        font-size: 23px;
+    }
+
+    .reviews-section {
+        padding: 30px 16px 45px;
+    }
+
+    .section-title {
+        font-size: 20px;
+        margin-bottom: 28px;
+    }
+
+    .review-card {
+        padding: 25px 0;
+    }
+
+    .review-top {
+        gap: 12px;
+    }
+
+    .agent-photo {
+        width: 85px;
+        min-width: 85px;
+        height: 100px;
+    }
+
+    .review-title {
+        font-size: 13px;
+        line-height: 1.5;
+        letter-spacing: 1px;
+    }
+
+    .stars {
+        font-size: 15px;
+    }
+
+    .rating {
+        font-size: 11px;
+    }
+
+    .expertise {
+        gap: 10px;
+        font-size: 9px;
+    }
+
+    .expertise .stars {
+        font-size: 10px;
+    }
+
+    .review-text {
+        font-size: 12px;
+        line-height: 1.7;
+        margin-top: 15px;
+    }
+
+    .reviewer-name {
+        font-size: 11px;
+    }
+
+    .review-button {
+        font-size: 12px;
+        padding: 10px 18px;
+    }
+
+    .pagination a {
+        width: 25px;
+        height: 25px;
+        font-size: 11px;
+    }
+
+    .footer {
+        padding: 40px 25px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px 20px;
+    }
+
+    .footer-logo {
+        font-size: 40px;
+    }
+
+    .footer-column h4 {
+        font-size: 11px;
+    }
+
+    .footer-column p,
+    .footer-column a {
+        font-size: 9px;
+        line-height: 2;
+        overflow-wrap: anywhere;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     HERO SECTION
+========================= -->
+
+<section class="hero">
+
+    <h1>What Our Clients Have To Say</h1>
+
+</section>
+
+
+
+<!-- =========================
+     REVIEWS SECTION
+========================= -->
+
+<section class="reviews-section">
+
+    <h2 class="section-title">Ratings & Reviews</h2>
+
+
+    <!-- AGENT FILTER -->
+
+    <div class="agent-filter">
+
+        <p>Agent Name:</p>
+
+        <div class="agent-list">
+
+            <button>Jeremy Larson</button>
+            <button>Katie Keller</button>
+            <button>Katlyn Christensen</button>
+            <button>Taylor Emerson</button>
+            <button>Christina Kim</button>
+            <button>Tammy Hilleary</button>
+            <button>Mark Hessen</button>
+            <button>Andrea Silva</button>
+            <button>Mina Behavi</button>
+            <button>Jesse Lopez</button>
+            <button>Jane Beach</button>
+            <button>Rachel Dose</button>
+            <button>Matt Mora</button>
+            <button>Yvonne Tovar</button>
+            <button>Phoebe Benet</button>
+            <button>Loren Morse</button>
+            <button>Dena Levy</button>
+            <button>Lizzy Kelly</button>
+            <button>Brant Schenk</button>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- REVIEW 1 -->
+
+    <div class="review-container">
+
+
+        <div class="review-card">
+
+            <div class="review-top">
+
+                <div class="agent-photo">
+                    <img src="ceo.png" alt="Real estate agent">
+                </div>
+
+                <div class="review-details">
+
+                    <h3 class="review-title">
+                        Consulted Me On Buying Or Selling A Home
+                    </h3>
+
+                    <div class="stars">★★★★★</div>
+
+                    <p class="rating">Rating: 5/5</p>
+
+                    <div class="expertise">
+
+                        <div>
+                            <span>Local knowledge:</span>
+                            <div class="stars">★★★★★</div>
+                            <span>Responsiveness:</span>
+                            <div class="stars">★★★★★</div>
+                        </div>
+
+                        <div>
+                            <span>Process expertise:</span>
+                            <div class="stars">★★★★★</div>
+                            <span>Negotiation skills:</span>
+                            <div class="stars">★★★★★</div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <p class="review-text">
+                Jeremy is a pleasure to work with. I met him through a friend
+                that he helped buy a home. I appreciate his communication
+                style, never rushed and very professional. He walked me
+                through the home buying process and is always available to
+                answer all my real estate questions. Happy to be working
+                with Jeremy Larson.
+            </p>
+
+            <p class="reviewer-name">- chasinglightbyhannah</p>
+
+            <div class="zillow">
+                <img src="zillow.png" alt="Zillow">
+            </div>
+
+            <button class="review-button">Write me a review!</button>
+
+        </div>
+
+
+
+        <!-- REVIEW 2 -->
+
+        <div class="review-card">
+
+            <div class="review-top">
+
+                <div class="agent-photo">
+                    <img src="ceo.png" alt="Real estate agent">
+                </div>
+
+                <div class="review-details">
+
+                    <h3 class="review-title">
+                        Listed And Sold A Home
+                    </h3>
+
+                    <div class="stars">★★★★★</div>
+
+                    <p class="rating">Rating: 5/5</p>
+
+                    <div class="expertise">
+
+                        <div>
+                            <span>Local knowledge:</span>
+                            <div class="stars">★★★★★</div>
+                            <span>Responsiveness:</span>
+                            <div class="stars">★★★★★</div>
+                        </div>
+
+                        <div>
+                            <span>Process expertise:</span>
+                            <div class="stars">★★★★★</div>
+                            <span>Negotiation skills:</span>
+                            <div class="stars">★★★★★</div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <p class="review-text">
+                Jeremy did an outstanding job with our condo purchase.
+                His level of service was exceptional. Jeremy also pointed
+                us in the right direction for financing. He helped every
+                step of the way and was super responsive.
+            </p>
+
+            <p class="reviewer-name">- Roy McDonald</p>
+
+            <div class="zillow">
+                <img src="zillow.png" alt="Zillow">
+            </div>
+
+            <button class="review-button">Write me a review!</button>
+
+        </div>
+
+
+
+        <!-- REVIEW 3 -->
+
+        <div class="review-card">
+
+            <div class="review-top">
+
+                <div class="agent-photo">
+                    <img src="ceo.png" alt="Real estate agent">
+                </div>
+
+                <div class="review-details">
+
+                    <h3 class="review-title">
+                        Consulted Me On Buying Or Selling A Home
+                    </h3>
+
+                    <div class="stars">★★★★★</div>
+
+                    <p class="rating">Rating: 5/5</p>
+
+                    <div class="expertise">
+
+                        <div>
+                            <span>Local knowledge:</span>
+                            <div class="stars">★★★★★</div>
+                            <span>Responsiveness:</span>
+                            <div class="stars">★★★★★</div>
+                        </div>
+
+                        <div>
+                            <span>Process expertise:</span>
+                            <div class="stars">★★★★★</div>
+                            <span>Negotiation skills:</span>
+                            <div class="stars">★★★★★</div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <p class="review-text">
+                Jeremy has been great to work with. I met him 2 years prior
+                at my neighbors open house. He stayed in touch with me and
+                randomly checked in to see if I had any questions. Never
+                pushy or applying urgency. Honestly he is a great person
+                that is full of valuable real estate experience and knowledge.
+                I'm looking forward to having Jeremy sell my home when I'm
+                ready to do so.
+            </p>
+
+            <p class="reviewer-name">- jaylenepina</p>
+
+            <div class="zillow">
+                <img src="zillow.png" alt="Zillow">
+            </div>
+
+            <button class="review-button">Write me a review!</button>
+
+        </div>
+
+
+
+        <!-- REVIEW 4 -->
+
+        <div class="review-card">
+
+            <div class="review-top">
+
+                <div class="agent-photo">
+                    <img src="ceo.png" alt="Real estate agent">
+                </div>
+
+                <div class="review-details">
+
+                    <h3 class="review-title">
+                        Showed Me Homes
+                    </h3>
+
+                    <div class="stars">★★★★★</div>
+
+                    <p class="rating">Rating: 5/5</p>
+
+                    <div class="expertise">
+
+                        <div>
+                            <span>Local knowledge:</span>
+                            <div class="stars">★★★★★</div>
+                            <span>Responsiveness:</span>
+                            <div class="stars">★★★★★</div>
+                        </div>
+
+                        <div>
+                            <span>Process expertise:</span>
+                            <div class="stars">★★★★★</div>
+                            <span>Negotiation skills:</span>
+                            <div class="stars">★★★★★</div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <p class="review-text">
+                Jeremy is extremely knowledgeable and looks out for your
+                best interests in the home buying process. As a first time
+                home buyer looking in the market things can seem overwhelming
+                without the right advice and expertise. Jeremy has helped
+                explain and provide examples of how everything from
+                pre-approval stage, loan offer strategies to keys in hand
+                works. He is a wonderful resource and very trusted.
+                We are happy to be working with him to purchase our dream home.
+            </p>
+
+            <p class="reviewer-name">- Matt Powers</p>
+
+            <div class="zillow">
+                <img src="zillow.png" alt="Zillow">
+            </div>
+
+            <button class="review-button">Write me a review!</button>
+
+        </div>
+
+
+
+        <!-- REVIEW 5 -->
+
+        <div class="review-card">
+
+            <div class="review-top">
+
+                <div class="agent-photo">
+                    <img src="realtor1.png" alt="Real estate agent">
+                </div>
+
+                <div class="review-details">
+
+                    <h3 class="review-title">
+                        Helped Me Buy Home
+                    </h3>
+
+                    <div class="stars">★★★★★</div>
+
+                    <p class="rating">Rating: 5/5</p>
+
+                    <div class="expertise">
+
+                        <div>
+                            <span>Local knowledge:</span>
+                            <div class="stars">★★★★★</div>
+                            <span>Responsiveness:</span>
+                            <div class="stars">★★★★★</div>
+                        </div>
+
+                        <div>
+                            <span>Process expertise:</span>
+                            <div class="stars">★★★★★</div>
+                            <span>Negotiation skills:</span>
+                            <div class="stars">★★★★★</div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <p class="review-text">
+                My husband and I worked with Katie Keller in the purchase
+                of our home and we could not have asked for a better realtor.
+                Katie Keller exceeded our expectations because she took
+                our best interest in mind with every decision and she also
+                had great advice to offer us. Katie was very trustworthy,
+                friendly, professional and personable. We really appreciated
+                that she had extensive knowledge about the local laws and
+                rules pertaining to the county in which we bought in.
+                Katie made the process of purchasing a home seamless because
+                she knew exactly what needed to be done and by whom and when.
+            </p>
+
+            <p class="reviewer-name">- ortizbeck</p>
+
+            <div class="zillow">
+                <img src="zillow.png" alt="Zillow">
+            </div>
+
+        </div>
+
+
+
+        <!-- REVIEW 6 -->
+
+        <div class="review-card">
+
+            <div class="review-top">
+
+                <div class="agent-photo">
+                    <img src="realtor1.png" alt="Real estate agent">
+                </div>
+
+                <div class="review-details">
+
+                    <h3 class="review-title">
+                        Listed And Sold A Home
+                    </h3>
+
+                    <div class="stars">★★★★★</div>
+
+                    <p class="rating">Rating: 5/5</p>
+
+                    <div class="expertise">
+
+                        <div>
+                            <span>Local knowledge:</span>
+                            <div class="stars">★★★★★</div>
+                            <span>Responsiveness:</span>
+                            <div class="stars">★★★★★</div>
+                        </div>
+
+                        <div>
+                            <span>Process expertise:</span>
+                            <div class="stars">★★★★★</div>
+                            <span>Negotiation skills:</span>
+                            <div class="stars">★★★★★</div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <p class="review-text">
+                Katie helped my wife and I navigate a really tough series
+                of situations in selling our home. She was straightforward
+                and set realistic expectations, which helped put stress
+                immensely. At the end, we got a great offer and we are so
+                thankful to Katie for her tenacity and hard work. If we
+                were staying in the area I wouldn't want to work with
+                anyone else.
+            </p>
+
+            <p class="reviewer-name">- user1035912</p>
+
+            <div class="zillow">
+                <img src="zillow.png" alt="Zillow">
+            </div>
+
+            <button class="review-button">Write me a review!</button>
+
+        </div>
+
+
+    </div>
+
+
+
+    <!-- PAGINATION -->
+
+    <div class="pagination">
+
+        <a href="#" class="previous">&lt; Prev</a>
+
+        <div>
+
+            <a href="#">1</a>
+            <a href="#" class="active">2</a>
+            <a href="#">3</a>
+            <a href="#">4</a>
+            <a href="#">5</a>
+            <a href="#">6</a>
+            <a href="#">7</a>
+            <a href="#">8</a>
+            <a href="#">9</a>
+            <a href="#">10</a>
+            <a href="#">11</a>
+            <a href="#">12</a>
+
+        </div>
+
+        <div>
+
+            <a href="#">13</a>
+            <a href="#">14</a>
+            <a href="#">15</a>
+            <a href="#">16</a>
+            <a href="#">17</a>
+            <a href="#">18</a>
+            <a href="#">19</a>
+            <a href="#">20</a>
+            <a href="#">21</a>
+            <a href="#">22</a>
+            <a href="#">23</a>
+
+        </div>
+
+        <div>
+            <a href="#">24</a>
+        </div>
+
+        <a href="#" class="next">Next &gt;</a>
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+
+        <!-- LOGO -->
+
+        <div class="footer-logo">
+            eXp
+            <span>REALTY</span>
+        </div>
+
+
+
+        <!-- POPULAR PAGES -->
+
+        <div class="footer-column">
+
+            <h4>Popular Pages</h4>
+
+            <a href="#">BUY</a>
+            <a href="#">SELL</a>
+            <a href="#">COMMUNITIES</a>
+            <a href="#">TESTIMONIALS</a>
+            <a href="#">TEAM</a>
+
+        </div>
+
+
+
+        <!-- CONTACT INFORMATION -->
+
+        <div class="footer-column">
+
+            <h4>LARSON REAL ESTATE TEAM</h4>
+
+            <p>
+                26366 CARMEL RANCHO LANE SUITE A
+            </p>
+
+            <p>
+                CARMEL-BY-THE-SEA, CA 93923
+            </p>
+
+            <p>
+                PHONE: (302) 713-1428
+            </p>
+
+            <p>
+                FAX: (302) 713-1428
+            </p>
+
+            <p>
+                EMAIL: INFO@LARSONNREALESTATE.COM
+            </p>
+
+        </div>
+
+
+    </div>
+
+</footer>
+
+
+</body>
+</html>
